@@ -3,7 +3,7 @@ import styled from 'styled-components';
 
 let Card = styled.div`
 background-color: #f3f8f4;
-border 1px solid #e0e8e2;
+border: 1px solid #e0e8e2;
 border-radius: 10px;
 width: 30%;
 padding: 20px;
@@ -20,7 +20,7 @@ margin: 10px 0;
 `;
 
 let Text = styled.p`
-color: #555
+color: #555;
 font-size: 1.3em;
 `;
 

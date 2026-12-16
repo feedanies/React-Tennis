@@ -46,7 +46,7 @@ export default function App() {
 
       <MainHeader
         title="Welcome to Tennis Club"
-        text="Play, train and improve your tennis skills with our friendly community"
+        text="Play, train and improve your tennis skills with our friendly community."
         buttonText="Join the Club"
       />
 
